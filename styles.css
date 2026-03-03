@@ -1,0 +1,39 @@
+body{
+    background-image: url('https://i.pinimg.com/originals/2b/3b/04/2b3b04771ccca26c3dd96d781b0117ca.jpg');
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0; 
+}
+.card{
+    align-items: center;
+    padding-top: 35px;
+    display: flex;
+    height: 600px;
+    width: 400px;
+    background-color: rgb(233, 217, 0);
+    align-self: center;
+    flex-direction: column;
+    border-radius: 10px;
+    border-color: rgb(0, 0, 153);
+    border-width: 4px;
+    border-style: solid;
+    gap:10px
+}
+input{
+    border-radius: 10px;
+    width: 260px;
+    height: 25px;
+    border-color: transparent;
+}
+button{
+    border-radius: 10px;
+    width: 260px;
+    height: 25px;
+    border-color: transparent;
+}
+.texto{
+    font-size: xx-large;
+}
